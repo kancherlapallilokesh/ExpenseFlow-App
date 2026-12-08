@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette -->
+    <color name="primary">#7C4DFF</color>
+    <color name="primary_variant">#5E35B1</color>
+    <color name="primary_light">#B47CFF</color>
+    <color name="secondary">#03DAC5</color>
+    <color name="secondary_variant">#00B3A4</color>
+
+    <!-- Backgrounds (overridden in values-night/) -->
+    <color name="background_dark">#F5F5F5</color>
+    <color name="surface_dark">#FFFFFF</color>
+    <color name="card_dark">#FFFFFF</color>
+    <color name="card_elevated">#F0F0F0</color>
+
+    <!-- Text (overridden in values-night/) -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#99000000</color>
+
+    <!-- Legacy light theme aliases -->
+    <color name="background_light">#F5F5F5</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="card_light">#FFFFFF</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B3FFFFFF</color>
+    <color name="text_primary_light">#1A1A1A</color>
+    <color name="text_secondary_light">#757575</color>
+
+    <!-- Status Colors -->
+    <color name="error">#CF6679</color>
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+
+    <!-- Category Colors -->
+    <color name="cat_food">#FF6B6B</color>
+    <color name="cat_travel">#4ECDC4</color>
+    <color name="cat_shopping">#FFE66D</color>
+    <color name="cat_fuel">#FF8B94</color>
+    <color name="cat_health">#6BCB77</color>
+    <color name="cat_education">#4D96FF</color>
+    <color name="cat_bills">#FF9F43</color>
+    <color name="cat_entertainment">#A29BFE</color>
+    <color name="cat_others">#636E72</color>
+
+    <!-- Gradient / Misc -->
+    <color name="gradient_start">#7C4DFF</color>
+    <color name="gradient_end">#03DAC5</color>
+    <color name="divider">#1F000000</color>
+    <color name="ripple">#33000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="overlay_dark">#80000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
